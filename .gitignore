@@ -1,0 +1,11 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.env
+.renv/
+.venv/
+__pycache__/
+*.py[cod]
+.deepeval/
+results*.jsonl
+eval_*.jsonl
+evaluated_results*.jsonl
+experiment_*.jsonl

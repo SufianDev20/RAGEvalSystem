@@ -1,0 +1,8 @@
+pymupdf>=2.1
+python-dotenv>=1.2.4
+langchain-openrouter>=0.2.9
+langchain>=1.4.9
+sentence-transformers>=6.2.0
+langchain-huggingface>=1.2.3
+pydantic>=2.14.3
+deepeval>=4.3.3
